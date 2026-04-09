@@ -1,0 +1,49 @@
+{
+  "name": "ocr-bdd-desktop",
+  "version": "0.1.0",
+  "description": "Local-first E2E visual testing framework with BDD — automates any application via OCR, navigating the screen like a human",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "bin": {
+    "ocr-bdd": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:bdd": "cucumber-js",
+    "test:feature": "cucumber-js",
+    "test:tag": "cucumber-js --tags",
+    "lint": "eslint 'src/**/*.ts' 'tests/**/*.ts' 'step_definitions/**/*.ts'"
+  },
+  "keywords": [
+    "ocr",
+    "bdd",
+    "e2e",
+    "testing",
+    "desktop",
+    "visual",
+    "cucumber",
+    "gherkin",
+    "automation",
+    "screen"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^10.9.0",
+    "@nut-tree-fork/nut-js": "^4.2.6",
+    "sharp": "^0.33.5",
+    "tesseract.js": "^5.1.1"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^7.18.0",
+    "@typescript-eslint/parser": "^7.18.0",
+    "eslint": "^8.57.1",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.4",
+    "vitest": "^1.6.0"
+  }
+}
